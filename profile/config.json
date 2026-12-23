@@ -1,0 +1,44 @@
+{
+  "username": "nguyetntn",
+  "shortName": "NGUYET",
+  "fullName": "Nhu Nguyet",
+  "role": "AI Operator · Student",
+  "location": "",
+  "avatar": "profile/avatar.png",
+  "about": [
+    {
+      "message": "AI Operator · Student",
+      "date": "current"
+    },
+    {
+      "message": "joined GitHub as @nguyetntn",
+      "date": "2025"
+    }
+  ],
+  "stack": [],
+  "projects": [],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@nguyetntn",
+      "url": "https://github.com/nguyetntn",
+      "icon": "github"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FFF8FA",
+      "border": "#F6DCE4",
+      "text": "#3B2029",
+      "secondary": "#96737F",
+      "squares": ["#FCECF1", "#FAD2DF", "#F5B0C7", "#EA8AAE", "#D46590"]
+    },
+    "dark": {
+      "card": "#181014",
+      "border": "#36232D",
+      "text": "#FDF2F6",
+      "secondary": "#C4A5B2",
+      "squares": ["#261820", "#5C3346", "#9E5C78", "#E397B6", "#FFC4DC"]
+    }
+  }
+}
